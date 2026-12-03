@@ -1,0 +1,11 @@
+[
+  {"op": "replace_text", "old": "CTRL", "new": "Control",
+   "note": "spell out the group name exactly as required by task"},
+  {"op": "replace_text", "old": "Expresion", "new": "Expression",
+   "note": "fix typo in axis label"},
+  {"op": "set_attr", "target_id": "p0-s1-b2", "attr": "fill",
+   "value": "#D55E00",
+   "note": "highlight the 12 h KO bar in vermillion"},
+  {"op": "remove", "target_id": "legend_1", "optional": true,
+   "note": "drop auto legend only if it overlaps data; optional edit"}
+]

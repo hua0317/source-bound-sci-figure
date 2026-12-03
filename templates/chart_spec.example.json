@@ -1,0 +1,58 @@
+{
+  "figure_id": "fig_expression",
+  "title": "Example only - do not ship as a case answer",
+  "size": {"width_mm": 120, "height_mm": 70},
+  "grid": {"ncol": 2},
+  "style": "nature",
+  "font": {"cjk": true, "size_pt": 7},
+  "panels": [
+    {
+      "label": "A",
+      "kind": "bar",
+      "title": "Relative expression",
+      "x": {"label": "Time (h)", "values": ["0", "6", "12"]},
+      "y": {"label": "mRNA level (fold change)"},
+      "legend": {"show": true, "loc": "best"},
+      "series": [
+        {
+          "name": "WT",
+          "y": [1.00, 1.42, 2.10],
+          "yerr": [0.08, 0.11, 0.15],
+          "error_meaning": "SD, n=3",
+          "source": {"file": "expression.csv",
+                     "y_column": "wt_mean", "yerr_column": "wt_sd",
+                     "rows": [1, 2, 3]}
+        },
+        {
+          "name": "KO",
+          "y": [1.00, 0.87, 0.55],
+          "yerr": [0.06, 0.09, 0.07],
+          "error_meaning": "SD, n=3",
+          "source": {"file": "expression.csv",
+                     "y_column": "ko_mean", "yerr_column": "ko_sd",
+                     "rows": [1, 2, 3]}
+        }
+      ],
+      "significance": [
+        {"between": ["0", "12"], "mark": "**", "p": 0.004,
+         "source_quote": "WT expression at 12 h rose 2.10-fold (P = 0.004)"}
+      ]
+    },
+    {
+      "label": "B",
+      "kind": "line",
+      "title": "Time course",
+      "x": {"label": "Time (h)", "values": [0, 6, 12]},
+      "y": {"label": "Protein level (a.u.)"},
+      "legend": {"show": true},
+      "series": [
+        {"name": "WT", "y": [1.0, 1.3, 1.9],
+         "source_quote": "protein levels in WT rose from 1.0 to 1.9 a.u. over 12 h"},
+        {"name": "KO", "y": [1.0, 1.1, 1.2],
+         "source_quote": "protein levels in KO rose from 1.0 to 1.2 a.u. over 12 h"}
+      ]
+    }
+  ],
+  "export": {"formats": ["svg", "pdf", "png"], "dpi": 300,
+             "transparent": false}
+}

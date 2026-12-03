@@ -1,0 +1,57 @@
+{
+  "default": {
+    "font_size_pt": 8,
+    "line_width_pt": 1.2,
+    "axis_width_pt": 0.8,
+    "palette": "okabe_ito",
+    "grid": false
+  },
+  "nature": {
+    "font_size_pt": 7,
+    "line_width_pt": 1.0,
+    "axis_width_pt": 0.6,
+    "palette": "okabe_ito",
+    "grid": false,
+    "note": "Nature single column 89 mm, double column 183 mm; sans-serif 5-7 pt"
+  },
+  "science": {
+    "font_size_pt": 7,
+    "line_width_pt": 1.0,
+    "axis_width_pt": 0.6,
+    "palette": "okabe_ito",
+    "grid": false,
+    "note": "Science single column ~55 mm, 1.5 col ~120 mm, double ~183 mm"
+  },
+  "acs": {
+    "font_size_pt": 7,
+    "line_width_pt": 1.0,
+    "axis_width_pt": 0.75,
+    "palette": "okabe_ito",
+    "grid": false,
+    "note": "ACS single column 3.25 in (82.5 mm), double 7 in (177.8 mm)"
+  },
+  "ieee": {
+    "font_size_pt": 8,
+    "line_width_pt": 1.0,
+    "axis_width_pt": 0.7,
+    "palette": "okabe_ito",
+    "grid": false,
+    "note": "IEEE column 3.5 in (88.9 mm)"
+  },
+  "grayscale_print": {
+    "font_size_pt": 8,
+    "line_width_pt": 1.2,
+    "axis_width_pt": 0.8,
+    "palette": "grayscale",
+    "grid": false,
+    "note": "for黑白打印或学位论文灰度要求"
+  },
+  "presentation": {
+    "font_size_pt": 12,
+    "line_width_pt": 2.0,
+    "axis_width_pt": 1.2,
+    "palette": "okabe_ito",
+    "grid": false,
+    "note": "幻灯片/汇报用大字版"
+  }
+}

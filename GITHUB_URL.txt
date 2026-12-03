@@ -1,0 +1,3 @@
+https://github.com/hua0317/source-bound-sci-figure
+SKILL.md
+说明：本仓库即本题作品本身（根目录 SKILL.md，脚本在 scripts/，模板在 templates/，文档在 docs/，示例在 examples/）。
